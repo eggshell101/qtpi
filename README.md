@@ -4,6 +4,8 @@ Build quantum circuits, run them, and see why they work. QTπ (QTPI) is a free W
 
 **[Download QTπ for Windows](https://github.com/eggshell101/qtpi/releases/latest)**
 
+Version 1.0.0, released 30 December 2026.
+
 ![The main window, with the list of algorithms and a drawing of Grover's search](pictures/main-window.png)
 
 ## What you can do
